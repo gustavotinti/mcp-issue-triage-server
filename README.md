@@ -1,5 +1,7 @@
 # mcp-issue-triage-server
 
+[![ci](https://github.com/gustavotinti/mcp-issue-triage-server/actions/workflows/ci.yml/badge.svg)](https://github.com/gustavotinti/mcp-issue-triage-server/actions/workflows/ci.yml) ![Node 24](https://img.shields.io/badge/node-24-5FA04E?logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 A **Model Context Protocol (MCP) server** that gives AI agents safe, tested tools to search, triage and label issues.
 
 Agents are only as reliable as the tools you hand them. This repo shows how to design those tools: small, typed, explainable, read-only by default, and impossible to make worse by retrying.
