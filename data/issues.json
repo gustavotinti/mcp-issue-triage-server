@@ -1,0 +1,10 @@
+[
+  { "id": 101, "title": "Customer charged twice after retrying checkout", "body": "When the card form times out and the user clicks Pay again, the payment goes through twice. Two charges on the same invoice.", "labels": [], "reactions": 4 },
+  { "id": 102, "title": "Double charge when checkout is retried", "body": "Clicking pay a second time after a timeout charges the card twice on the same invoice.", "labels": [], "reactions": 1 },
+  { "id": 103, "title": "App crashes on Android 14 when opening settings", "body": "Crash every time I open Settings on a Pixel 8. Stack trace attached. Cannot change my password.", "labels": [], "reactions": 23 },
+  { "id": 104, "title": "Please add support for SAML SSO with Okta", "body": "We would like to log in with Okta. Feature request for enterprise plan.", "labels": [], "reactions": 12 },
+  { "id": 105, "title": "API returns 429 too early", "body": "We hit 429 rate limit errors at around 300 requests per minute, docs say 600. Looks wrong.", "labels": [], "reactions": 6 },
+  { "id": 106, "title": "Session token exposed in URL after login", "body": "After OAuth login the session token shows up in the query string and ends up in browser history. Security issue.", "labels": [], "reactions": 2 },
+  { "id": 107, "title": "How do I export my data?", "body": "Is there a way to download everything as CSV?", "labels": [], "reactions": 0 },
+  { "id": 108, "title": "Button misaligned on Safari", "body": "The save button overlaps the footer on Safari 18. Cosmetic but annoying.", "labels": [], "reactions": 3 }
+]

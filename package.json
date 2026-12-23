@@ -1,0 +1,24 @@
+{
+  "name": "mcp-issue-triage-server",
+  "version": "1.0.0",
+  "description": "MCP server that gives AI agents safe, tested tools to search, triage and label issues: read-only hints, idempotent writes, tool errors instead of crashes.",
+  "main": "src/main.ts",
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "start": "node src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  }
+}
